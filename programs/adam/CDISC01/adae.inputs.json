@@ -1,0 +1,47 @@
+{
+  "bundle": {
+    "id": "a474e5fc-a74e-4549-8f9d-fdad97700b43",
+    "name": "ADAE Dataset",
+    "policy": "ADaM QC Plan - High Risk",
+    "stage": "Self QC"
+  },
+  "project": {
+    "id": "69f51679544ca06d66716565",
+    "name": "CDISC01_CSR",
+    "owner": "CDISC01_ReportingTeam",
+    "study": "CDISC01"
+  },
+  "dataset": "ADAE",
+  "spec": {
+    "filename": "adam_derivations_spec.csv",
+    "volume": "CDISC01_CSR_DATA_DEV",
+    "snapshot": 4
+  },
+  "sdtm": {
+    "volume": "CDISC01_SDTMBLIND",
+    "volume_id": "43d47cd8-af02-4d8e-8d0b-ab046102c03b",
+    "unique_name": "netapp-volume-CDISC01_SDTMBLIND-43d47cd8-af02-4d8e-8d0b-ab046102c03b",
+    "snapshot": 56,
+    "files": [
+      "ae.sas7bdat"
+    ]
+  },
+  "adam": {
+    "volume": "CDISC01_CSR_DATA_PROD",
+    "volume_id": "e1aa3ad3-7dfb-415e-9434-3a1600e198d8",
+    "unique_name": "netapp-volume-CDISC01_CSR_PROD-e1aa3ad3-7dfb-415e-9434-3a1600e198d8",
+    "snapshot": 5,
+    "files": [
+      "adam/adsl.sas7bdat"
+    ]
+  },
+  "output": {
+    "name": "CDISC01_CSR_DATA_DEV",
+    "id": "8b11dafd-190e-4445-ba82-d35164b6a93c",
+    "dir": "agent/adam"
+  },
+  "program": "programs/adam/CDISC01/adae.R",
+  "session_id": "20261202-171933-2cac8d~3164038a-6809-4f20-bb5f-0efba00494ab",
+  "program_version": 8,
+  "program_sha256": "f8f75750e7b8cce186d4d8abe964e8838cf50be87b6c8dcb6916644b5ab6268a"
+}
