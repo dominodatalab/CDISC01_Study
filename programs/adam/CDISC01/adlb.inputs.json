@@ -1,0 +1,47 @@
+{
+  "bundle": {
+    "id": "403fb30d-19c8-4d9e-baa2-bae2887bface",
+    "name": "ADLB Dataset",
+    "policy": "ADaM QC Plan - Low Risk",
+    "stage": "Self QC"
+  },
+  "project": {
+    "id": "69f51679544ca06d66716565",
+    "name": "CDISC01_CSR",
+    "owner": "CDISC01_ReportingTeam",
+    "study": "CDISC01"
+  },
+  "dataset": "ADLB",
+  "spec": {
+    "filename": "adam_derivations_spec.csv",
+    "volume": "CDISC01_CSR_DATA_DEV",
+    "snapshot": 14
+  },
+  "sdtm": {
+    "volume": "CDISC01_SDTMBLIND",
+    "volume_id": "43d47cd8-af02-4d8e-8d0b-ab046102c03b",
+    "unique_name": "netapp-volume-CDISC01_SDTMBLIND-43d47cd8-af02-4d8e-8d0b-ab046102c03b",
+    "snapshot": 57,
+    "files": [
+      "lb.sas7bdat"
+    ]
+  },
+  "adam": {
+    "volume": "CDISC01_CSR_DATA_DEV",
+    "volume_id": "8b11dafd-190e-4445-ba82-d35164b6a93c",
+    "unique_name": "netapp-volume-CDISC01_CSR_DEV-8b11dafd-190e-4445-ba82-d35164b6a93c",
+    "snapshot": 14,
+    "files": [
+      "adam/adsl.sas7bdat"
+    ]
+  },
+  "output": {
+    "name": "CDISC01_CSR_DATA_DEV",
+    "id": "8b11dafd-190e-4445-ba82-d35164b6a93c",
+    "dir": "agent/adam"
+  },
+  "program": "programs/adam/CDISC01/adlb.R",
+  "session_id": "20261213-234718-c94588~3164038a-6809-4f20-bb5f-0efba00494ab",
+  "program_version": 13,
+  "program_sha256": "9d0c951b7b39e06b2d5f428185b8711ff722b8a5bcbb9f73663c2ef53ecc82c1"
+}
